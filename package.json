@@ -1,0 +1,25 @@
+{
+  "name": "jastra",
+  "displayName": ".",
+  "description": "demo syntax highlighter",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "jastra",
+      "aliases": ["Jastra", "jastra"],
+      "extensions": [".jastra"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "jastra",
+      "scopeName": "source.jastra",
+      "path": "./syntaxes/jastra.tmLanguage.json"
+    }]
+  }
+}
